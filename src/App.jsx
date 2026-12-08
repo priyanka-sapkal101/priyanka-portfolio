@@ -170,7 +170,7 @@ revealTargets.forEach((element) => {
     <div className="scroll-progress" style={{ width: `${scrollProgress}%` }}/>
     <header className="site-header">
       <nav className="nav-wrap" aria-label="Main navigation">
-        <a className="brand" href="#home" onClick={closeMenu}><span>.</span></a>
+        <a className="brand" href="#home" onClick={closeMenu}><span></span></a>
         <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><span/><span/><span/></button>
         <div className={`nav-links ${menuOpen ? 'nav-open' : ''}`}>
           {navigation.map(([label, id]) => <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} onClick={closeMenu}>{label}</a>)}
